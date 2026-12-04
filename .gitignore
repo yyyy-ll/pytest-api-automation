@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+logs/
+report/temp/
+.pytest_cache/
+.idea/
+conf/config.ini
